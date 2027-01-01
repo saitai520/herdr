@@ -16,6 +16,8 @@ __pycache__/
 !/docs/versions/
 !/docs/versions/**
 !/docs/manual-zh.md
+!/docs/analysis-5w2h-zh.md
+!/docs/analysis-report-zh.md
 /.local/
 /backlog
 
